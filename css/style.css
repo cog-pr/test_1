@@ -1,0 +1,245 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5f6f8;
+  --card-bg: #ffffff;
+  --text: #1f2430;
+  --muted: #5b6472;
+  --border: #e1e4e9;
+  --primary: #2a5bd7;
+  --primary-hover: #1e46ad;
+  --correct: #1e8e3e;
+  --correct-bg: #e6f4ea;
+  --incorrect: #c5221f;
+  --incorrect-bg: #fce8e6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161a;
+    --card-bg: #1e2128;
+    --text: #e8eaed;
+    --muted: #a3abb8;
+    --border: #33373f;
+    --primary: #6ea1ff;
+    --primary-hover: #8fb5ff;
+    --correct: #7ddc9c;
+    --correct-bg: #10321d;
+    --incorrect: #ff9a94;
+    --incorrect-bg: #3a1917;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.page-header h1 {
+  font-size: 1.4rem;
+  margin: 0 0 4px;
+}
+
+.home-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.card-desc {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.lecture-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lecture-list li a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.lecture-list li a:hover {
+  border-color: var(--primary);
+}
+
+.lecture-list .lecture-no {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.quiz-progress {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.quiz-question {
+  font-size: 1.15rem;
+  margin: 0 0 16px;
+  white-space: pre-wrap;
+}
+
+.choice-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choice-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.choice-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+}
+
+.choice-btn:disabled {
+  cursor: default;
+}
+
+.choice-btn.is-correct {
+  border-color: var(--correct);
+  background: var(--correct-bg);
+  color: var(--correct);
+  font-weight: bold;
+}
+
+.choice-btn.is-incorrect {
+  border-color: var(--incorrect);
+  background: var(--incorrect-bg);
+  color: var(--incorrect);
+  font-weight: bold;
+}
+
+.feedback {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.feedback-verdict {
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.feedback-verdict.correct { color: var(--correct); }
+.feedback-verdict.incorrect { color: var(--incorrect); }
+
+.feedback-explanation {
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.result-score {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.result-wrong-item {
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.result-wrong-item p {
+  margin: 4px 0;
+}
+
+.result-wrong-item .rw-question {
+  font-weight: bold;
+}
+
+.result-wrong-item .rw-your {
+  color: var(--incorrect);
+}
+
+.result-wrong-item .rw-correct {
+  color: var(--correct);
+}
+
+.result-wrong-item .rw-explanation {
+  color: var(--muted);
+}
+
+.result-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}

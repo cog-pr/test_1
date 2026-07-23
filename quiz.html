@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>クイズ | 著作権の経済分析 復習クイズ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+  <header class="page-header">
+    <h1><a class="home-link" href="index.html">著作権の経済分析 復習クイズ</a></h1>
+    <p id="quiz-context" class="subtitle"></p>
+  </header>
+
+  <section class="card" id="quiz-section">
+    <div id="quiz-progress" class="quiz-progress"></div>
+    <h2 id="quiz-question" class="quiz-question"></h2>
+    <ul id="quiz-choices" class="choice-list"></ul>
+    <div id="quiz-feedback" class="feedback" hidden>
+      <p id="feedback-verdict" class="feedback-verdict"></p>
+      <p id="feedback-explanation" class="feedback-explanation"></p>
+      <button id="next-btn" class="btn btn-primary">次へ</button>
+    </div>
+  </section>
+
+  <section class="card" id="result-section" hidden>
+    <h2>結果</h2>
+    <p id="result-score" class="result-score"></p>
+    <div id="result-wrong-list"></div>
+    <div class="result-actions">
+      <a class="btn btn-secondary" href="index.html">トップに戻る</a>
+      <button id="retry-btn" class="btn btn-primary">同じ条件でもう一度</button>
+    </div>
+  </section>
+
+  <section class="card" id="empty-section" hidden>
+    <p>該当する問題データが見つかりませんでした。<a href="index.html">トップに戻る</a></p>
+  </section>
+</div>
+
+<script src="data/L02.js"></script>
+<script src="data/L03.js"></script>
+<script src="data/L04.js"></script>
+<script src="data/L06.js"></script>
+<script src="data/L07.js"></script>
+<script src="data/L08.js"></script>
+<script src="data/L09.js"></script>
+<script src="data/L10-11.js"></script>
+<script src="data/L12-13.js"></script>
+<script src="data/L14.js"></script>
+<script src="js/lectures.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
